@@ -1,0 +1,31 @@
+package _13_Heranca_Polimorfismo.exFixacao2.entities;
+
+public abstract class TaxPayer {
+    private String name;
+    private Double anualIncome;
+
+    public TaxPayer(String name, Double anualIncome) {
+        this.name = name;
+        this.anualIncome = anualIncome;
+    }
+
+    public double tax(){
+        return anualIncome;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public Double getAnualIncome() {
+        return anualIncome;
+    }
+
+    public void setAnualIncome(Double anualIncome) {
+        this.anualIncome = anualIncome;
+    }
+}
