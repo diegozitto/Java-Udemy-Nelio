@@ -11,9 +11,9 @@ public class Company extends TaxPayer{
     @Override
     public double tax() {
         if(numberOfEmployees <= 10){
-            return (super.tax() * 0.16);
+            return (getAnualIncome() * 0.16);
         } else {
-            return (super.tax() * 0.14);
+            return (getAnualIncome() * 0.14);
         }
     }
 }

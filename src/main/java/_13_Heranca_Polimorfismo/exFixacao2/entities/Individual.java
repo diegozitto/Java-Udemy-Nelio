@@ -10,10 +10,10 @@ public class Individual extends TaxPayer{
 
     @Override
     public double tax() {
-        if(super.tax() < 20000.00){
-            return (super.tax() * 0.15) - (healthExpenditures/2);
+        if(getAnualIncome() < 20000.00){
+            return (getAnualIncome() * 0.15) - (healthExpenditures/2);
         } else {
-            return (super.tax() * 0.25) - (healthExpenditures/2);
+            return (getAnualIncome() * 0.25) - (healthExpenditures/2);
         }
     }
 }

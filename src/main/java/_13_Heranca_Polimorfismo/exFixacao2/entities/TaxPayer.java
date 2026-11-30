@@ -9,9 +9,7 @@ public abstract class TaxPayer {
         this.anualIncome = anualIncome;
     }
 
-    public double tax(){
-        return anualIncome;
-    }
+    public abstract double tax();
 
     public String getName() {
         return name;
